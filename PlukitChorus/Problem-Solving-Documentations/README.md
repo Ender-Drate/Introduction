@@ -24,6 +24,7 @@
 | [03-input.md](03-input.md) | 触摸误触/卡死/失灵、矩阵鬼键、标志位消抖 |
 | [04-system-and-toolchain.md](04-system-and-toolchain.md) | 看门狗、死锁、UI/串口阻塞、Kconfig/工具链/烧录 |
 | [05-methodology-and-kit.md](05-methodology-and-kit.md) | 反汇编恢复引脚、串口遥测、视频音频分析、调试套件 |
+| [06-field-session-2.md](06-field-session-2.md) | 单键静音（uint8 溢出）、刺啦（除法欠载）、花屏/卡顿、GUIDE 进不去、触点误释放、鼓声小、烧录提速、需求理解 |
 
 ## 一分钟速查
 

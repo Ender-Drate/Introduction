@@ -168,6 +168,7 @@ I (2050) touch: pad 0 GPIO7 baseline=56269 thresh=1125
 ## 8. 相关链接
 
 - 源码：<https://github.com/Embryo-X/Plukit-Chorus>
+- GUIDE 模式说明：[GUIDE-MODE.md](GUIDE-MODE.md)
 - 问题档案（按原理整理）：[Problem-Solving-Documentations/](Problem-Solving-Documentations/README.md)
 - 旧参考（仅历史价值）：`Multi-person-collaborative-instrument`、`ESP32-Piano-With-LED-And-OLED`
 - 本交接仓库：<https://github.com/Ender-Drate/Introduction>
